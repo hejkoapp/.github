@@ -8,42 +8,36 @@
   </a>
 </p>
 
-<h1 align="center">Hejko — Voice Baby Tracker</h1>
+<h1 align="center">Hejko</h1>
 
 <p align="center">
-  <strong>Log feeding, sleep, diapers &amp; medicine in 2 seconds with one voice phrase.</strong><br />
-  Built for tired parents on <strong>iPhone, Android &amp; Apple Watch</strong> · Available in Ukrainian, Polish &amp; English.
+  Voice baby tracker for iPhone, Android, and Apple Watch.<br />
+  Say what happened when your hands are full, and Hejko logs feeding, sleep, diapers, or medicine.<br />
+  Available in Ukrainian, Polish, and English.
 </p>
 
 <p align="center">
-  <a href="https://hejko.app">Website (UA)</a> ·
-  <a href="https://hejko.app/pl/">Polski (PL)</a> ·
-  <a href="https://hejko.app/en/">English (EN)</a> ·
+  <a href="https://hejko.app">Українська</a> ·
+  <a href="https://hejko.app/pl/">Polski</a> ·
+  <a href="https://hejko.app/en/">English</a> ·
   <a href="https://hejko.app/llms.txt">llms.txt</a>
 </p>
 
 ---
 
-### What Hejko does
-- **Hands-free voice logging:** say *"fed 120 ml"*, *"left breast 15 minutes"*, or *"wet diaper"* — Hejko parses the event into a structured timeline without digging through menus at 3 AM. *(Voice recognition requires an internet connection; buttons, timers, white noise, and log history work offline.)*
-- **Calm, zero-guilt design:** equal respect for breastfeeding and formula feeding, soft dark mode for night feeds, and no stressful "norms" badges.
-- **Family sync &amp; Apple Watch:** shared baby log for both parents and quick voice logging right from the wrist.
+### What it does
+- **Voice logging in plain speech:** mention the side, volume, or time in one sentence (e.g., *"fed 15 minutes on the right and fell asleep at 2:20 PM"*) and Hejko fills in the right log fields. Voice recordings are never stored.
+- **Built for 3 AM:** warm dark colors with no bright glare, equal support for breastfeeding and bottle feeding, and no pushy schedules or "norms".
+- **Shared log & Apple Watch:** invite your partner, grandparents, or babysitter via a two-tap QR code, and dictate straight from your wrist when your phone is across the room.
+- **Offline ready:** logging, timers, and the built-in white noise sound box work without internet; a connection is only needed for voice recognition and family sync.
 
 ### Free web tools (no signup, no ads)
-- 🔊 **Online Baby White Noise Player:** [English](https://hejko.app/en/white-noise/) · [Українська](https://hejko.app/white-noise/) · [Polski](https://hejko.app/pl/white-noise/) — white, pink, brown noise &amp; soft rain synthesized live in the browser.
-- ⏰ **Baby Wake Windows Calculator (0–18 months):** [English](https://hejko.app/en/wake-windows/) · [Українська](https://hejko.app/wake-windows/) · [Polski](https://hejko.app/pl/wake-windows/)
-- 🎙️ **Voice Baby Tracker Guide:** [English](https://hejko.app/en/voice-tracker/) · [Українська](https://hejko.app/voice-tracker/) · [Polski](https://hejko.app/pl/voice-tracker/)
-- 📊 **Baby Tracker Comparison (2026):** [English](https://hejko.app/en/compare/) · [Українська](https://hejko.app/compare/) · [Polski](https://hejko.app/pl/compare/)
+- **Online Baby White Noise Player:** [English](https://hejko.app/en/white-noise/) · [Українська](https://hejko.app/white-noise/) · [Polski](https://hejko.app/pl/white-noise/)
+- **Baby Wake Windows Calculator (0–18 months):** [English](https://hejko.app/en/wake-windows/) · [Українська](https://hejko.app/wake-windows/) · [Polski](https://hejko.app/pl/wake-windows/)
+- **Voice Baby Tracker Guide:** [English](https://hejko.app/en/voice-tracker/) · [Українська](https://hejko.app/voice-tracker/) · [Polski](https://hejko.app/pl/voice-tracker/)
+- **Baby Tracker Comparison (2026):** [English](https://hejko.app/en/compare/) · [Українська](https://hejko.app/compare/) · [Polski](https://hejko.app/pl/compare/)
 
-### Official profiles
-- 🌐 Website: [hejko.app](https://hejko.app)
-- 📸 Instagram: [@hejkoapp](https://www.instagram.com/hejkoapp/)
-- 🧵 Threads: [@hejko.app](https://www.threads.com/@hejko.app)
-- 🎵 TikTok: [@hejko.app](https://www.tiktok.com/@hejko.app)
-- 𝕏 X (Twitter): [@hejkoapp](https://x.com/hejkoapp)
-- 📘 Facebook: [facebook.com/hejkoapp](https://www.facebook.com/hejkoapp)
-- ▶️ YouTube: [@hejkoapp](https://www.youtube.com/@hejkoapp)
+### Links
+[hejko.app](https://hejko.app) · [Instagram](https://www.instagram.com/hejkoapp/) · [Threads](https://www.threads.com/@hejko.app) · [TikTok](https://www.tiktok.com/@hejko.app) · [X](https://x.com/hejkoapp) · [Facebook](https://www.facebook.com/hejkoapp) · [YouTube](https://www.youtube.com/@hejkoapp)
 
----
-
-Created by **Roman Tymosevych** (Warsaw, Poland) · Contact &amp; launch waitlist: [`support@hejko.app`](mailto:support@hejko.app) · [Join launch waitlist](https://hejko.app/en/#notify)
+Built by **Roman Tymosevych** (Warsaw, Poland) · [`support@hejko.app`](mailto:support@hejko.app) · [Launch waitlist](https://hejko.app/en/#notify)
