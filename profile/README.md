@@ -1,6 +1,10 @@
 <p align="center">
   <a href="https://hejko.app">
-    <img src="https://hejko.app/assets/calm-sm.webp" width="96" height="119" alt="Hejko hedgehog mascot" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./hejko-night.gif" />
+      <source media="(prefers-color-scheme: light)" srcset="./hejko-day.gif" />
+      <img src="./hejko-day.gif" width="168" height="168" alt="Hejko animated 3D hedgehog mascot" />
+    </picture>
   </a>
 </p>
 
