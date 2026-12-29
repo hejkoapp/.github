@@ -28,7 +28,7 @@
 ### What it does
 - **Voice logging in plain speech:** mention the side, volume, or time in one sentence (e.g., *"fed 15 minutes on the right and fell asleep at 2:20 PM"*) and Hejko fills in the right log fields. Voice recordings are never stored.
 - **Built for 3 AM:** warm dark colors with no bright glare, equal support for breastfeeding and bottle feeding, and no pushy schedules or "norms".
-- **Shared log & Apple Watch:** invite your partner, grandparents, or babysitter via a two-tap QR code, and dictate straight from your wrist when your phone is across the room.
+- **Shared log & Apple Watch:** invite your partner, grandparents, or babysitter via a 6-character code or invite link, and dictate straight from your wrist when your phone is across the room.
 - **Offline ready:** logging, timers, and the built-in white noise sound box work without internet; a connection is only needed for voice recognition and family sync.
 
 ### Free web tools (no signup, no ads)
