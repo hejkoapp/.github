@@ -32,10 +32,10 @@
 - **Offline ready:** logging, timers, and the built-in white noise sound box work without internet; a connection is only needed for voice recognition and family sync.
 
 ### Free web tools (no signup, no ads)
-- **Online Baby White Noise Player:** [English](https://hejko.app/en/white-noise/) · [Українська](https://hejko.app/white-noise/) · [Polski](https://hejko.app/pl/white-noise/)
+- **Online Sleep Sounds Player (Rain, Sea, Wind, Steady Noise):** [English](https://hejko.app/en/white-noise/) · [Українська](https://hejko.app/white-noise/) · [Polski](https://hejko.app/pl/white-noise/)
 - **Baby Wake Windows Calculator (0–18 months):** [English](https://hejko.app/en/wake-windows/) · [Українська](https://hejko.app/wake-windows/) · [Polski](https://hejko.app/pl/wake-windows/)
 - **Voice Baby Tracker Guide:** [English](https://hejko.app/en/voice-tracker/) · [Українська](https://hejko.app/voice-tracker/) · [Polski](https://hejko.app/pl/voice-tracker/)
-- **Baby Tracker Comparison (2026):** [English](https://hejko.app/en/compare/) · [Українська](https://hejko.app/compare/) · [Polski](https://hejko.app/pl/compare/)
+- **Why Hejko (Features & Advantages):** [English](https://hejko.app/en/compare/) · [Українська](https://hejko.app/compare/) · [Polski](https://hejko.app/pl/compare/)
 
 ### Links
 [hejko.app](https://hejko.app) · [Instagram](https://www.instagram.com/hejkoapp/) · [Threads](https://www.threads.com/@hejko.app) · [TikTok](https://www.tiktok.com/@hejko.app) · [X](https://x.com/hejkoapp) · [Facebook](https://www.facebook.com/hejkoapp) · [YouTube](https://www.youtube.com/@hejkoapp)
