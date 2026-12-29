@@ -26,10 +26,10 @@
 ---
 
 ### What it does
-- **Voice logging in plain speech:** mention the side, volume, or time in one sentence (e.g., *"fed 15 minutes on the right and fell asleep at 2:20 PM"*) and Hejko fills in the right log fields. Voice recordings are never stored.
-- **Built for 3 AM:** warm dark colors with no bright glare, equal support for breastfeeding and bottle feeding, and no pushy schedules or "norms".
-- **Shared log & Apple Watch:** invite your partner, grandparents, or babysitter via a 6-character code or invite link, and dictate straight from your wrist when your phone is across the room.
-- **Offline ready:** logging, timers, and the built-in white noise sound box work without internet; a connection is only needed for voice recognition and family sync.
+- **Voice logging & Apple Watch:** speak normally on your phone or straight from your wrist (e.g., *"fed 15 minutes on the right and fell asleep at 2:20 PM"*). Hejko fills in the right log fields, asks you to confirm medication entries before saving, and never stores voice recordings.
+- **Home & Lock Screen widgets:** check the last feeding and running sleep on your iPhone Home Screen or Lock Screen without opening the app.
+- **Built for 3 AM:** warm dark colors with no bright glare, a gentle next-sleep window based on your baby's own logs, equal support for breastfeeding and bottle feeding, and no pushy "norms".
+- **Shared log & offline ready:** invite your partner, grandparents, or babysitter via QR code, 6-character code, or invite link (valid 7 days); logging, timers, and the 4 built-in sleep sounds work without internet.
 
 ### Free web tools (no signup, no ads)
 - **Online Sleep Sounds Player (Rain, Sea, Wind, Steady Noise):** [English](https://hejko.app/en/white-noise/) · [Українська](https://hejko.app/white-noise/) · [Polski](https://hejko.app/pl/white-noise/)
