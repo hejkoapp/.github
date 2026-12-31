@@ -35,6 +35,7 @@
 - **Online Sleep Sounds Player (Rain, Sea, Wind, Steady Noise):** [English](https://hejko.app/white-noise/) · [Українська](https://hejko.app/uk/white-noise/) · [Polski](https://hejko.app/pl/white-noise/)
 - **Baby Wake Windows Calculator (0–18 months):** [English](https://hejko.app/wake-windows/) · [Українська](https://hejko.app/uk/wake-windows/) · [Polski](https://hejko.app/pl/wake-windows/)
 - **Voice Baby Tracker Guide:** [English](https://hejko.app/voice-tracker/) · [Українська](https://hejko.app/uk/voice-tracker/) · [Polski](https://hejko.app/pl/voice-tracker/)
+- **Apple Watch & iPhone Widgets Guide:** [English](https://hejko.app/apple-watch/) · [Українська](https://hejko.app/uk/apple-watch/) · [Polski](https://hejko.app/pl/apple-watch/)
 - **Why Hejko (Features & Advantages):** [English](https://hejko.app/compare/) · [Українська](https://hejko.app/uk/compare/) · [Polski](https://hejko.app/pl/compare/)
 
 ### Links
