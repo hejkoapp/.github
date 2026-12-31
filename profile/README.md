@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://hejko.app">
+  <a href="https://hejko.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./hejko-night.gif" />
       <source media="(prefers-color-scheme: light)" srcset="./hejko-day.gif" />
@@ -13,13 +13,13 @@
 <p align="center">
   Voice baby tracker for iPhone, Android, and Apple Watch.<br />
   Say what happened when your hands are full, and Hejko logs feeding, sleep, diapers, or medicine.<br />
-  Available in Ukrainian, Polish, and English.
+  Available in English, Ukrainian, and Polish.
 </p>
 
 <p align="center">
-  <a href="https://hejko.app">Українська</a> ·
+  <a href="https://hejko.app/">English</a> ·
+  <a href="https://hejko.app/uk/">Українська</a> ·
   <a href="https://hejko.app/pl/">Polski</a> ·
-  <a href="https://hejko.app/en/">English</a> ·
   <a href="https://hejko.app/llms.txt">llms.txt</a>
 </p>
 
@@ -32,12 +32,12 @@
 - **Shared log & offline ready:** invite your partner, grandparents, or babysitter via QR code, 6-character code, or invite link (valid 7 days); logging, timers, and the 4 built-in sleep sounds work without internet.
 
 ### Free web tools (no signup, no ads)
-- **Online Sleep Sounds Player (Rain, Sea, Wind, Steady Noise):** [English](https://hejko.app/en/white-noise/) · [Українська](https://hejko.app/white-noise/) · [Polski](https://hejko.app/pl/white-noise/)
-- **Baby Wake Windows Calculator (0–18 months):** [English](https://hejko.app/en/wake-windows/) · [Українська](https://hejko.app/wake-windows/) · [Polski](https://hejko.app/pl/wake-windows/)
-- **Voice Baby Tracker Guide:** [English](https://hejko.app/en/voice-tracker/) · [Українська](https://hejko.app/voice-tracker/) · [Polski](https://hejko.app/pl/voice-tracker/)
-- **Why Hejko (Features & Advantages):** [English](https://hejko.app/en/compare/) · [Українська](https://hejko.app/compare/) · [Polski](https://hejko.app/pl/compare/)
+- **Online Sleep Sounds Player (Rain, Sea, Wind, Steady Noise):** [English](https://hejko.app/white-noise/) · [Українська](https://hejko.app/uk/white-noise/) · [Polski](https://hejko.app/pl/white-noise/)
+- **Baby Wake Windows Calculator (0–18 months):** [English](https://hejko.app/wake-windows/) · [Українська](https://hejko.app/uk/wake-windows/) · [Polski](https://hejko.app/pl/wake-windows/)
+- **Voice Baby Tracker Guide:** [English](https://hejko.app/voice-tracker/) · [Українська](https://hejko.app/uk/voice-tracker/) · [Polski](https://hejko.app/pl/voice-tracker/)
+- **Why Hejko (Features & Advantages):** [English](https://hejko.app/compare/) · [Українська](https://hejko.app/uk/compare/) · [Polski](https://hejko.app/pl/compare/)
 
 ### Links
-[hejko.app](https://hejko.app) · [Instagram](https://www.instagram.com/hejkoapp/) · [Threads](https://www.threads.com/@hejko.app) · [TikTok](https://www.tiktok.com/@hejko.app) · [X](https://x.com/hejkoapp) · [Facebook](https://www.facebook.com/hejkoapp) · [YouTube](https://www.youtube.com/@hejkoapp)
+[hejko.app](https://hejko.app/) · [Instagram](https://www.instagram.com/hejkoapp/) · [Threads](https://www.threads.com/@hejko.app) · [TikTok](https://www.tiktok.com/@hejko.app) · [X](https://x.com/hejkoapp) · [Facebook](https://www.facebook.com/hejkoapp) · [YouTube](https://www.youtube.com/@hejkoapp)
 
-Built by **Roman Tymosevych** (Warsaw, Poland) · [`support@hejko.app`](mailto:support@hejko.app) · [Launch waitlist](https://hejko.app/en/#notify)
+Built by [**Roman Tymosevych**](https://tymosevych.com) (Warsaw, Poland) · [`support@hejko.app`](mailto:support@hejko.app) · [Launch waitlist](https://hejko.app/#notify)
